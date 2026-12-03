@@ -1,0 +1,16 @@
+/* Utilidades específicas del dashboard IT (vúmetro, canvas, teclado). */
+
+.vumeter-track {
+  background: linear-gradient(to right, #10b981 0%, #10b981 60%, #f59e0b 75%, #f43f5e 100%);
+}
+
+.keyboard-key[data-state='pass'] {
+  background-color: rgb(6 78 59);
+  border-color: rgb(16 185 129);
+  color: rgb(209 250 229);
+}
+
+.tracking-canvas {
+  touch-action: none;
+  cursor: crosshair;
+}

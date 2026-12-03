@@ -1,0 +1,8 @@
+# Normalizar finales de línea: repo LF, checkout según OS salvo scripts.
+* text=auto eol=crlf
+# Scripts y configs Linux/Docker siempre LF + ejecutable preservado por git.
+update.sh text eol=lf
+Dockerfile text eol=lf
+docker-compose.yml text eol=lf
+nginx/*.conf text eol=lf
+*.sh text eol=lf

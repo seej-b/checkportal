@@ -1,0 +1,14 @@
+services:
+  checkportal:
+    build: .
+    container_name: checkportal
+    ports:
+      - "${HOST_PORT:-8082}:${PORT:-5055}"
+    env_file:
+      - .env
+    environment:
+      - PORT=${PORT:-5055}
+      - NODE_ENV=production
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
