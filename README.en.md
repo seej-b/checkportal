@@ -5,7 +5,7 @@
 > Centralized web platform to diagnose headsets, keyboards and mice in a single controlled environment.  
 > Professional, auditable, time-stamped workflow for IT teams.
 
-Live demo: **https://checkportal.vercel.app**
+Live demo: **https://checkportal-beryl.vercel.app**
 
 ![CheckPortal Dashboard](docs/screenshots/dashboard.png)
 
@@ -13,7 +13,7 @@ Live demo: **https://checkportal.vercel.app**
 
 ---
 
-## Executive summary
+## Key Features
 
 - **Headsets / Audio:** microphone vu-meter 0–100% with MUTE validation, L/R speaker and sweep test, cable stability.
 - **Keyboard:** full virtual matrix, rollover and coverage metrics, stuck-key detection and cable test.

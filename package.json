@@ -34,6 +34,7 @@
     "type": "git",
     "url": "https://github.com/seej-b/checkportal.git"
   },
+  "homepage": "https://checkportal-beryl.vercel.app",
   "author": "CheckPortal Contributors",
   "dependencies": {
     "bcryptjs": "^3.0.3",

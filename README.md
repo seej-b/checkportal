@@ -5,7 +5,7 @@
 > Plataforma web centralizada para diagnosticar diademas, teclados y ratones en un único entorno controlado.  
 > Flujo profesional, auditable y con marca de tiempo para equipos de IT.
 
-Demo en vivo: **checkportal-beryl.vercel.app**
+Demo en vivo: **https://checkportal-beryl.vercel.app**
 
 ![CheckPortal Dashboard](docs/screenshots/dashboard.png)
 
@@ -13,7 +13,7 @@ Demo en vivo: **checkportal-beryl.vercel.app**
 
 ---
 
-## Resumen ejecutivo
+## Funcionalidades principales
 
 - **Diademas / Audio:** prueba de micrófono con vúmetro 0–100% y validación MUTE, test de altavoces L/R y barrido, monitor de estabilidad de cable.
 - **Teclado:** matriz virtual completa, métricas de rollover y cobertura, detección de teclas pegadas y test de cable.
