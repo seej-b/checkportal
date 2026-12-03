@@ -5,7 +5,7 @@
 > Plataforma web centralizada para diagnosticar diademas, teclados y ratones en un único entorno controlado.  
 > Flujo profesional, auditable y con marca de tiempo para equipos de IT.
 
-Demo en vivo: **https://checkportal.vercel.app**
+Demo en vivo: **checkportal-beryl.vercel.app**
 
 ![CheckPortal Dashboard](docs/screenshots/dashboard.png)
 
