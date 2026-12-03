@@ -76,6 +76,8 @@ When `DEMO_MODE=true` or running on Vercel (`VERCEL=1`) without a writable DB, t
 
 Frontend additionally falls back to `localStorage` mock login (`admin / CheckPortal2026!`) if the API is unreachable — ideal for a static-only deployment.
 
+> **Project status — v1.0.0 & Snipe-IT scope:** This is the first functional version (`v1.0.0`), intended as an evolutive base open to future improvements and integrations. The **Snipe-IT integration is fully optional** — it depends on whether the organization/user uses that inventory system — and currently works as an initial/basic connection (`POST /api/baja` checkout) that can be extended per environment needs.
+
 ---
 
 ## 3. Tech Stack & Architecture
@@ -299,7 +301,9 @@ For full Mic/HID/USB support, terminate TLS in the outer Nginx (HTTPS + trusted 
 
 ---
 
-## 10. Contributing & License
+## 10. Contributing, Project Status & License
+
+> **Project status — v1.0.0:** This release is the first functional version (`v1.0.0`) — a stable, evolutive base ready for production use and open to future improvements. The current Snipe-IT wiring is intentionally basic/optional (see §2); each deployment can expand the mapping (`ACCESSORY_*_ID`, `SNIPE_BAJAS_USER_ID`, checkout notes) without touching the core diagnostics.
 
 PRs welcome. Keep `tsc --noEmit` clean and files ≤150 lines.
 

@@ -153,7 +153,7 @@ y el versionado sigue [Semantic Versioning](https://semver.org/lang/es/).
 - `HeadsetPage`: integra `VuMeter` + `ToneGenerator` + `CableStabilityMonitor` + **Sección Snipe-IT** (select `logitech|jabra|plantronics|genericas`, confirmación y `POST /api/baja` con logs exportados).
 - `headset/types.ts`: `ToneChannel`, `MuteTestStatus`, `BajaBrand` y respuestas tipadas de `/api/baja`.
 
-### Cambiado — Puertos locales (conflicto OfficeManager)
+### Cambiado — Puertos locales (evitar colisión con otro servicio local)
 - Backend proxy `PORT` 5050 → **5055** (`.env`, `.env.example`, `server/config.ts`, `docker-compose`, `Dockerfile`, `nginx`, `StatusBar`, `update.sh`).
 - Vite dev 5173 → **5178** (`vite.config.ts`, proxy `/api → localhost:5055`). `HOST_PORT` se mantiene en **8082**.
 

@@ -1,7 +1,7 @@
 {
-  "name": "CheckPortal",
+  "name": "CheckPortal — IT Peripheral Diagnostic Suite",
   "short_name": "CheckPortal",
-  "description": "Plataforma IT de diagnóstico de periféricos",
+  "description": "IT Peripheral Diagnostic Suite for headsets, keyboards and mice",
   "display": "standalone",
   "background_color": "#09090b",
   "theme_color": "#09090b",

@@ -76,6 +76,8 @@ Cuando `DEMO_MODE=true` o al correr en Vercel (`VERCEL=1`) sin una BD escribible
 
 El frontend además hace fallback a login simulado en `localStorage` (`admin / CheckPortal2026!`) si la API no está disponible — ideal para un despliegue solo-estático.
 
+> **Estado del proyecto — v1.0.0 y alcance Snipe-IT:** Esta es una primera versión funcional (`v1.0.0`), pensada como base evolutiva abierta a futuras mejoras e integraciones. La **integración con Snipe-IT es completamente opcional** — depende de si la organización o usuario utiliza ese sistema de inventario — y actualmente funciona como una conexión inicial/básica (`POST /api/baja` checkout) que puede ampliarse según las necesidades de cada entorno.
+
 ---
 
 ## 3. Stack Tecnológico y Arquitectura
@@ -299,7 +301,9 @@ Para soporte completo de Mic/HID/USB, termina TLS en el Nginx externo (HTTPS + c
 
 ---
 
-## 10. Contribuir y Licencia
+## 10. Contribuir, Estado del Proyecto y Licencia
+
+> **Estado del proyecto — v1.0.0:** Esta entrega es la primera versión funcional (`v1.0.0`) — una base estable y evolutiva lista para uso productivo y abierta a futuras mejoras. El cableado actual con Snipe-IT es intencionalmente básico/opcional (ver §2); cada despliegue puede ampliar el mapeo (`ACCESSORY_*_ID`, `SNIPE_BAJAS_USER_ID`, notas de checkout) sin tocar el núcleo de diagnóstico.
 
 PRs bienvenidos. Mantén `tsc --noEmit` limpio y archivos ≤150 líneas.
 

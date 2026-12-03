@@ -1,6 +1,6 @@
 {
   "name": "checkportal",
-  "version": "0.12.1",
+  "version": "1.0.0",
   "description": "CheckPortal — IT Peripheral Diagnostic Suite. Diagnostico de diademas, teclados y ratones con marca de tiempo y registro centralizado.",
   "private": false,
   "type": "module",
